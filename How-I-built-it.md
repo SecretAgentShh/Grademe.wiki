@@ -1,3 +1,3 @@
 1. [Student Class](https://spring.io/blog/2011/02/10/getting-started-with-spring-data-jpa)
 
-2.[Student Repo](https://medium.com/@bubu.tripathy/best-practices-creating-repository-interfaces-with-jpa-d904bee64397)
+2. [Student Repo](https://medium.com/@bubu.tripathy/best-practices-creating-repository-interfaces-with-jpa-d904bee64397)
