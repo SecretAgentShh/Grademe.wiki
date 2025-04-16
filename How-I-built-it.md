@@ -6,4 +6,4 @@
 3. [Student Controller](https://spring.io/guides/gs/spring-boot) and this helped for [mappings](https://spring.io/guides/tutorials/rest)
 
 ### FRONTEND - REACT AND VITE because I love a good seamless visual
-1. [Getting started with first bare page from VITE and REACT](https://vite.dev/guide/)
+1. Getting started with first bare page from [VITE](https://vite.dev/guide/) and to build the page with [REACT](https://react.dev/learn)
