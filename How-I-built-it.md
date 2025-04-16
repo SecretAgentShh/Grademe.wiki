@@ -7,4 +7,4 @@
 
 ### FRONTEND - REACT AND VITE because I love a good seamless visual
 1. Getting started with first bare page from [VITE](https://vite.dev/guide/) and to build the page with [REACT](https://react.dev/learn)
-2. [Table display](https://react.dev/learn/thinking-in-react)
+2. [Table display](https://react.dev/learn/thinking-in-react) and [page design](comingsoon)
