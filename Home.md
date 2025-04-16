@@ -1,6 +1,10 @@
 Welcome to the Grademe wiki!
 
-##  How is this my project ? 
+# How I made this project
+After the full clean swipe I was unable to get the same code which was excellent because NOW each and every line on my project has been built by referring to docs like Devs do(well they also do chatgpt for lil things but...nvm) and you can find everything in the next wiki pages!
+
+# BACKSTORY
+##  How was this my project ? (Background scene before everything got swiped clean and I had NO BACKUPS )
 _I created a mini springboot app with vite and react and jpa repo and java based on every single code line ChatGPT provided.
  Sure, I can work on the functionality but I feel I cannot upload this or should I just credit you for the basic things you helped me with :)_ \
 A) Then I got this reply to pacify all those worried about plagiarism because learning is free for those who truly want to learn rather than mere copying.
