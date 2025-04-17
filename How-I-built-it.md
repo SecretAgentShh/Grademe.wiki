@@ -8,4 +8,5 @@
 ### FRONTEND - REACT AND VITE because I love a good seamless visual
 1. Getting started with first bare page from [VITE](https://vite.dev/guide/) and to build the page with [REACT](https://react.dev/learn)
 2. [Table display](https://react.dev/learn/thinking-in-react) and [page design](comingsoon)
-3. Boilerplate code for skeleton of page from chatgpt with the prompt asking for barebones page of getting and adding(posting) students :) (because even experienced dev's can use resources like Chatgpt for good purposes of learning)
+3. Boilerplate code for skeleton of page from chatgpt with the prompt asking for barebones page of getting and adding(posting) students :) (because even experienced dev's can use resources like Chatgpt for good purposes of learning) 
+![image](https://github.com/user-attachments/assets/feef1968-53f3-45bd-b432-a1a70733a76b)
