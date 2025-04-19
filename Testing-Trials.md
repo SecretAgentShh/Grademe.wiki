@@ -8,6 +8,6 @@ Here is some troubleshooting you can try:
 * Update the project after checking by Maven-> Update Project-> Optional(Force update checkbox) but helps to update better and OK.
 * Finally, Download Maven itself to check for the error. Run `mvn clean test`. Then deal with error using online forums or even ChatGPT. The focus is on learning not mere creation and show off.
 
-## Where I went wrong
+## Where I went wrong due to oversight on path location of Testing file!
 All this just to learn that my Tester file was in src/main/java instead of src/test/java and running a simple `mvn clean test -e` and Chatgpt-ing the error was the fix.
 Finally RUN `mvn clean test` to verify your BUILD SUCCESSFUL then call me to throw a party because we can hand it over to the testers now. Whew!
