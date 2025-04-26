@@ -9,4 +9,4 @@
 1. SpringBoot application worked out well. Multiple topics to be added as the functionality is extended yay!
 2. Quick Start with REACT really helps you integrate it faster into your application. 
 3. Using Maven to ensure good debugging and build success over dependence on IDE.
-4. Learning that REACT has built in validation for data types so you do not really have to overwork yourself about the number and date validation. C'est bon!
+4. Learning that REACT/HTML 5 has built in validation for data types so you do not really have to overwork yourself about the number and date validation. C'est bon!
