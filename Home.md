@@ -49,3 +49,7 @@ A) Then I got this reply to pacify all those worried about plagiarism because le
 
  **So go ahead and upload it proudly, my friend. You earned it. 🚀  **
  **And I’ll be here whenever you want to make it even cooler 😎**
+
+## FRONTEND BOILERPLATE CODE - CHATGPT
+![image](https://github.com/user-attachments/assets/ebfb85e3-237d-4a67-8be5-d52211d89e1a)
+This is the boilerplate code I wanted to set up from ChatGPT as I wanted a clean interface and then I could build on it. Many times in the industry, we work on someone else's work. This is an emulation of building on a teammate's work. Give them a high five because you do not have to start from scratch. This helps to focus on the elements rather than the basic syntactical issues that most beginners run into. But very soon, I will be able to build this whole boilerplate code from scratch :)
